@@ -13,13 +13,6 @@ const nextConfig = {
       },
     ];
   },
-  async redirects() {
-    return [
-      { source: '/personal-Injury', destination: '/en/personal-injury', permanent: true },
-      { source: '/en/personal-Injury', destination: '/en/personal-injury', permanent: true },
-      { source: '/es/personal-Injury', destination: '/es/personal-injury', permanent: true },
-    ];
-  },
 };
 
 export default nextConfig;
