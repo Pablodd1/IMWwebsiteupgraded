@@ -10,7 +10,7 @@ import VToneBenefit from "../../../segments/vtone/VToneBenefit";
 import VToneTestimonials from "../../../segments/vtone/VToneTestimonials";
 import VToneFAQ from "../../../segments/vtone/VToneFAQ";
 
-const BASE_URL = 'https://innovativemedicalwellness.com';
+const BASE_URL = 'https://www.innovativemedicalwellness.com';
 
 export async function generateMetadata({ params }) {
   const { lang } = await params;

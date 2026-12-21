@@ -1,6 +1,6 @@
 import ContactUs from "@SEGMENT/ContactUs";
 
-const BASE_URL = 'https://innovativemedicalwellness.com';
+const BASE_URL = 'https://www.innovativemedicalwellness.com';
 
 export async function generateMetadata({ params }) {
     const par = await params;

@@ -11,7 +11,7 @@ const CostQueryCTA = dynamic(() => import('@SEGMENT/costCTA'));
 import { getDictionary } from '@JSON/index';
 import { serviceLocalKeywords } from '../../seo/local-seo-config';
 
-const BASE_URL = 'https://innovativemedicalwellness.com';
+const BASE_URL = 'https://www.innovativemedicalwellness.com';
 
 const VALID_SERVICES = new Set([
     'anti-aging-medicine',

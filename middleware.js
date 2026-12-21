@@ -37,11 +37,18 @@ export function middleware(request) {
         (locale) => pathname.startsWith(`/${locale}/`) || pathname === `/${locale}`
     );
 
-    if (pathnameHasLocale) return;
+    if (pathnameHasLocale) {
+        if (/[A-Z]/.test(pathname)) {
+            const lowerUrl = request.nextUrl.clone();
+            lowerUrl.pathname = pathname.toLowerCase();
+            return NextResponse.redirect(lowerUrl, 308);
+        }
+        return;
+    }
 
     const locale = getLocale(request);
-    request.nextUrl.pathname = `/${locale}${pathname}`;
-    return NextResponse.redirect(request.nextUrl);
+    request.nextUrl.pathname = `/${locale}${pathname.toLowerCase()}`;
+    return NextResponse.redirect(request.nextUrl, 308);
 }
 
 export const config = {

@@ -11,7 +11,7 @@ import FloatingActionMenu from '@ELEMENT/FloatingActionMenu';
 import MarketingAndAnalyticsScripts from '../components/MarketingAndAnalyticsScripts';
 import { localFAQs } from '../seo/local-seo-config';
 
-const BASE_URL = 'https://innovativemedicalwellness.com';
+const BASE_URL = 'https://www.innovativemedicalwellness.com';
 
 export async function generateMetadata({ params }) {
   const par = await params;

@@ -3,7 +3,7 @@
 import React from 'react';
 import styles from './page.module.scss';
 
-const BASE_URL = 'https://innovativemedicalwellness.com';
+const BASE_URL = 'https://www.innovativemedicalwellness.com';
 
 export async function generateMetadata({ params }) {
     const par = await params;

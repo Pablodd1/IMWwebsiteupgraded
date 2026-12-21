@@ -14,7 +14,7 @@ import dynamic from "next/dynamic";
 const Gallery = dynamic(() => import('@ELEMENT/getGallery'));
 import InteractiveCTA from "@ELEMENT/InteractiveCTA";
 
-const BASE_URL = 'https://innovativemedicalwellness.com';
+const BASE_URL = 'https://www.innovativemedicalwellness.com';
 
 export async function generateMetadata({ params }) {
   const par = await params;

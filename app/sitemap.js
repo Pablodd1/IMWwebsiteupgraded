@@ -1,5 +1,5 @@
 export default function sitemap() {
-  const baseUrl = 'https://innovativemedicalwellness.com';
+  const baseUrl = 'https://www.innovativemedicalwellness.com';
   const lastModified = new Date();
   const locales = ['en', 'es'];
 

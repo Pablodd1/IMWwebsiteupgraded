@@ -78,7 +78,7 @@ export default function robots() {
         allow: ['/', '/llms.txt', '/llms-full.txt'],
       },
     ],
-    sitemap: 'https://innovativemedicalwellness.com/sitemap.xml',
-    host: 'https://innovativemedicalwellness.com',
+    sitemap: 'https://www.innovativemedicalwellness.com/sitemap.xml',
+    host: 'https://www.innovativemedicalwellness.com',
   };
 }

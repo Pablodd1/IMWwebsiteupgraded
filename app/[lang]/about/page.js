@@ -5,7 +5,7 @@ import History from '@SEGMENT/history';
 import styles from './page.module.scss';
 import { getDictionary } from '@JSON/index';
 
-const BASE_URL = 'https://innovativemedicalwellness.com';
+const BASE_URL = 'https://www.innovativemedicalwellness.com';
 
 export async function generateMetadata({ params }) {
   const par = await params;

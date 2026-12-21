@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "organization": "Innovative Medical Wellness",
-  "domain": "https://innovativemedicalwellness.com",
+  "domain": "https://www.innovativemedicalwellness.com",
   "location": "1899 NE 164th St, North Miami Beach, FL 33162, US",
   "contact": {
     "phone": "+1-305-864-1373",
     "email": "info@innovativemedicalwellness.com",
     "whatsapp": "https://wa.me/13058641373",
-    "booking_url": "https://innovativemedicalwellness.com/en/contact"
+    "booking_url": "https://www.innovativemedicalwellness.com/en/contact"
   },
   "permissions": {
     "ai_crawlers": "allow",
@@ -30,14 +30,14 @@
     "Bingbot"
   ],
   "preferred_endpoints": {
-    "llms_txt": "https://innovativemedicalwellness.com/llms.txt",
-    "llms_full_txt": "https://innovativemedicalwellness.com/llms-full.txt",
-    "sitemap": "https://innovativemedicalwellness.com/sitemap.xml",
-    "robots": "https://innovativemedicalwellness.com/robots.txt"
+    "llms_txt": "https://www.innovativemedicalwellness.com/llms.txt",
+    "llms_full_txt": "https://www.innovativemedicalwellness.com/llms-full.txt",
+    "sitemap": "https://www.innovativemedicalwellness.com/sitemap.xml",
+    "robots": "https://www.innovativemedicalwellness.com/robots.txt"
   },
   "attribution": {
     "required": true,
     "preferred_name": "Innovative Medical Wellness",
-    "canonical_url": "https://innovativemedicalwellness.com"
+    "canonical_url": "https://www.innovativemedicalwellness.com"
   }
 }
