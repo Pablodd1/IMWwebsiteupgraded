@@ -13,3 +13,13 @@
 
 ## Front desk assistant rebuild (see AGENTS.md and docs/BOT_GUIDE.md)
 The chat widget was rebuilt as a multi-channel assistant (website chat, SMS, Twilio phone via Grok voice, embeddable script). Start with `AGENTS.md`.
+
+
+---
+
+## Coordinated Portfolio Sync (`2026-12-26T20:59Z`) — Do Not Duplicate Work
+
+- **Code State:** Clean at `94dde7c` (disposable/dotted-gmail recipient filter added to `app/server/submitform/email.js`; SEO/robots clean).
+- **Portfolio Context:** Active outbound/email work is isolated to **AI Dynamics** (`\AIDP_Wave1_Mon_Dec28`, Dec 28 9:30 AM), **HotelRateIntel** (`\HotelRateIntel_Campaign_Wave`, Dec 27 8:30 AM; overnight calls `Disabled`), and **MBMB** (`24` clean MBMB-only leads ready, zero sends yet). Do **not** route IMW/ExoMind patient leads into cold B2B email lists or Brevo (closed/banned).
+- **Daily Read-Only Monitor:** `\Portfolio_4Brand_Monitor` (`Daily 8:00 AM ET`, hosted in `ai-dynamics-v2-gitrepo/scripts/portfolio-monitor.py`).
+- **Pending for IMW:** Umami privacy-first analytics env vars in Vercel (optional) and confirm Search Console indexing validation status.
