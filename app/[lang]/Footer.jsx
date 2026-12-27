@@ -44,6 +44,18 @@ const Footer = async ({ LANG }) => {
                 </nav>
             </section>
             <section className={styles.bottom} >
+                <div style={{ borderTop: '1px solid rgba(255,255,255,0.12)', padding: '12px 16px', textAlign: 'center', fontSize: '11px', lineHeight: 1.8, opacity: 0.8 }}>
+                    <span style={{ fontWeight: 600, marginRight: 8 }}>Sister Network:</span>
+                    <a href="https://www.aidynamic.pro/" target="_blank" rel="noopener noreferrer" style={{ margin: '0 6px' }}>AI Dynamics</a>·
+                    <a href="https://medicalbillingmb.com/" target="_blank" rel="noopener noreferrer" style={{ margin: '0 6px' }}>Medical Billing Miami Beach</a>·
+                    <a href="https://hotelrateintel.com/" target="_blank" rel="noopener noreferrer" style={{ margin: '0 6px' }}>HotelRateIntel</a>·
+                    <a href="https://305business.llc/" target="_blank" rel="noopener noreferrer" style={{ margin: '0 6px' }}>305 Business</a>·
+                    <a href="https://www.cedexx.net/" target="_blank" rel="noopener noreferrer" style={{ margin: '0 6px' }}>CEDEXX</a>·
+                    <a href="https://buildingapp.us/" target="_blank" rel="noopener noreferrer" style={{ margin: '0 6px' }}>Building Innovation AI</a>·
+                    <a href="https://jasmiamimethod.fit/" target="_blank" rel="noopener noreferrer" style={{ margin: '0 6px' }}>JAS Miami Method</a>·
+                    <a href="https://pocketscribe.online/" target="_blank" rel="noopener noreferrer" style={{ margin: '0 6px' }}>PocketScribe</a>·
+                    <a href="https://aimedicalscriber.com/" target="_blank" rel="noopener noreferrer" style={{ margin: '0 6px' }}>AI Medical Scriber</a>
+                </div>
                 <footer className={styles.footer}>
                     <section className={styles.footerLinks}>
                         <p>© All Rights Reserved.</p>
